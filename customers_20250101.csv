@@ -1,0 +1,5 @@
+customer_id,first_name,last_name,email,signup_date,country
+101,Rahul,Sharma,rahul@gmail.com,2024-12-15,India
+102,Ananya,Verma,ananya@gmail.com,2024-11-10,India
+103,John,Doe,john@gmail.com,2024-10-05,USA
+104,Emily,Smith,emily@gmail.com,2024-09-20,UK

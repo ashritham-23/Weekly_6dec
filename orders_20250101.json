@@ -1,0 +1,6 @@
+{"order_id": 5001, "order_timestamp": "2025-01-01 10:15:00", "customer_id": 101, "product_id": 201, "quantity": 1, "total_amount": 799, "currency": "USD", "status": "PLACED"}
+{"order_id": 5002, "order_timestamp": "2025-01-01 11:20:00", "customer_id": 102, "product_id": 202, "quantity": 1, "total_amount": 1199, "currency": "USD", "status": "PLACED"}
+{"order_id": 5003, "order_timestamp": "2025-01-01 12:00:00", "customer_id": 103, "product_id": 203, "quantity": 2, "total_amount": 240, "currency": "EUR", "status": "PLACED"}
+{"order_id": 5004, "order_timestamp": "2025-01-01 13:30:00", "customer_id": 104, "product_id": 204, "quantity": 1, "total_amount": 250, "currency": "USD", "status": "PLACED"}
+{"order_id": 5004, "order_timestamp": "2025-01-01 14:00:00", "customer_id": 104, "product_id": 204, "quantity": 1, "total_amount": 250, "currency": "USD", "status": "UPDATED"}
+{"order_id": 5005, "order_timestamp": "2025-01-01 15:00:00", "customer_id": 102, "product_id": 203, "quantity": -1, "total_amount": 120, "currency": "USD", "status": "PLACED"}
